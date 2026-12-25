@@ -1,0 +1,23 @@
+# System 7.0.1.1 on a Mac II: Customize, "System Software for any Macintosh".
+# The last click is Restart's neighbour, Shut Down: its name is not unique.
+set default-timeout 2000s
+wait for 200s
+wait for 60s
+guest key return
+wait for 60s
+guest click button "Customize"
+wait for 60s
+guest click button "Switch Disk"
+wait for 40s
+guest click button "Switch Disk"
+wait for 40s
+guest click text "System Software for any"
+wait for 30s
+guest click button "Install"
+wait text "successful" 2000s
+wait for 30s
+guest click button "Quit"
+wait for 60s
+guest click 488 188
+wait off 200s
+exit 0

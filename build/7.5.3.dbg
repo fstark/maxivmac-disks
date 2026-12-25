@@ -1,0 +1,23 @@
+# System 7.5.3 on a Mac II: Customize, "Universal System for any Macintosh".
+# Not used by build.sh: it needs its 16 floppies in at once, and maxivmac has 6
+# drives (https://github.com/fstark/maxivmac/issues/44).  Stops when the
+# Installer is done: quit it and shut down by hand.
+set default-timeout 40000s
+wait for 400s
+guest key return
+wait for 150s
+guest click button "Continue"
+wait for 60s
+guest click button "Switch Disk"
+wait for 40s
+guest click button "Switch Disk"
+wait for 40s
+guest drag 168 133 168 149
+wait for 60s
+guest click 102 168
+wait for 40s
+guest click 138 232
+wait for 30s
+guest click button "Install"
+wait text "successful"
+wait for 60s

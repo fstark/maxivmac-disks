@@ -1,0 +1,26 @@
+# System 6.0.8 on a Mac Plus: Customize, "System software for any Macintosh".
+set default-timeout 2000s
+wait text "Trash"
+wait for 10s
+guest click text "System Tools"
+wait for 3s
+guest key cmd-O
+wait for 15s
+guest click text "Installer"
+wait for 3s
+guest key cmd-O
+wait for 40s
+guest key return
+wait for 30s
+guest click button "Customize"
+wait for 20s
+guest click text "System software for any"
+wait for 10s
+guest click button "Install"
+wait text "successful"
+wait for 10s
+guest click button "Quit"
+wait for 40s
+guest menu "Special" "Shut Down"
+wait for 60s
+exit 0
