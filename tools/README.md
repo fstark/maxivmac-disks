@@ -41,12 +41,21 @@ Hard Disk ToolKit 1.8 also installs HDT Diagnostic, which tests the SCSI disks w
 4.3, which only later Macs have. In System 6, copy it to the System Folder and open the Control
 Panel. In System 7, open it from the floppy.
 
+## Network
+
+| Disk | What it is | Original | From |
+|------|------------|----------|------|
+| `daynaport-7.7.1.dsk` | DaynaPORT Installer 7.7.1 (Dayna, 1997), 1.44 MB. Has the driver 1.2.5 of the DaynaPORT SCSI/Link, an Ethernet adapter for the SCSI port | `DaynaPORT_Installer.img_.sit` | |
+
+The installer opens on Systems 6.0.8 and 7.1, on a Plus and on a Mac II. The driver isn't tested yet:
+maxivmac doesn't emulate the adapter. Its Read Me says to have no other Ethernet adapter in the Mac.
+
 ## The images
 
 `silverlining-5.7.dsk`, `fwb-hdt-1.8.dsk` and `scsiprobe-4.3-5.2.dsk` are the original Disk Copy 4.2
 images. The others are raw images, 800K or 1.44 MB.
 
-Those of Hard Disk ToolKit 1.3.1 were compressed by Disk Copy 6, which macOS can't read any more.
+Those of Hard Disk ToolKit 1.3.1 and DaynaPORT were compressed by Disk Copy 6, which macOS can't read any more.
 Unpack the archive with `unar`, then:
 
     ./ndif2raw.py "HDT1.3.1/HDT™DiskOne.img" fwb-hdt-1.3.1-1.dsk
