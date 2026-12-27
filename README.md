@@ -37,6 +37,11 @@ hfsutils. 7.5.3 needs its 16 floppies in at once, and maxivmac has
 To install something else, or to add printers, start from the first floppy of a set
 with a blank disk and the other floppies beside it.
 
+## Tools
+
+[`tools/`](tools/README.md) has other companies' software, for testing: hard disk formatting tools
+for now, each on its own floppy.
+
 ## Where they come from
 
 - **1.1, 2.0 and 3.2:** <https://earlymacintosh.org/disk_images.html>. These Systems
