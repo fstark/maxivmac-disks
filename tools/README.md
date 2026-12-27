@@ -45,7 +45,7 @@ Panel. In System 7, open it from the floppy.
 
 | Disk | What it is | Original | From |
 |------|------------|----------|------|
-| `daynaport-7.7.1.dsk` | DaynaPORT Installer 7.7.1 (Dayna, 1997), 1.44 MB. Has the driver 1.2.5 of the DaynaPORT SCSI/Link, an Ethernet adapter for the SCSI port | `DaynaPORT_Installer.img_.sit` | |
+| `daynaport-7.7.1.dsk` | DaynaPORT Installer 7.7.1 (Dayna, 1997), 1.44 MB. Has the driver 1.2.5 of the DaynaPORT SCSI/Link, an Ethernet adapter for the SCSI port | `DaynaPORT_Installer.img_.sit` | [archive.org](https://archive.org/details/dayna-port-installer.img) |
 
 The installer opens on Systems 6.0.8 and 7.1, on a Plus and on a Mac II. The driver isn't tested yet:
 maxivmac doesn't emulate the adapter. Its Read Me says to have no other Ethernet adapter in the Mac.
