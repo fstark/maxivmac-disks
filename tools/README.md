@@ -16,13 +16,16 @@ Setup, is on the System floppies: `6.0.8/Utilities 1.dsk`, `7.0.1.1/Disk Tools.d
 | `fwb-hdt-1.8.dsk` | Hard Disk ToolKit 1.8 (1995). To be installed, which takes a few minutes | `10112B1A` | `FWB_HD_Toolkit_1.8.sit` | Macintosh Repository |
 | `lido-7.56.dsk` | Lido 7.56, with PMount and Lido INIT (Surf City Software, 1996) | Not needed | `lido7.56.sit` | [Macintosh Garden](https://macintoshgarden.org/apps/lido-756) |
 | `silverlining-5.31.dsk` | Silverlining 5.31, with Silver Init and Time Drive (La Cie, 1991) | Not needed | `silver_lining.sit` | Macintosh Repository |
-| `silverlining-5.6.3.dsk` | Silverlining 5.6.3, the application only (La Cie, 1995) | Not needed | `Silverlining-5-6-3.sit` | Macintosh Repository |
 | `silverlining-5.7.dsk` | La Cie Storage Utilities, the complete floppy, with Silverlining 5.7 (1996) | Not needed | `LaCie_Storage_Utilities_5.7.img_.zip` | Macintosh Repository |
 | `silverlining-5.8.3.dsk` | Silverlining 5.8.3, with Silverlining Lite 2.2.1 (La Cie, 1998) | Not needed | `Silverlining-5-8-3.sit` | Macintosh Repository |
 
-All of them open on Systems 6.0.8, 7.0.1.1, 7.1 and 7.5.3, on a Plus and on a Mac II, and find a
-SCSI disk. On a Mac II, Hard Disk ToolKit 1.8 shows its capacity as 0 MB. The latest of each brand is enough to format a disk: the older ones are here because they
-write older drivers. Formatting is not tested yet.
+All of them open on Systems 6.0.8, 7.0.1.1, 7.1 and 7.5.3, on a Plus and on a Mac II. From System
+7.1 on a Plus, each one formatted a blank disk, which then started a Plus and a Mac II with a 7.1
+System Folder. The latest of each brand is enough: the older ones are here because they write older
+drivers.
+
+On a Plus, skip the test of the driver settings that Hard Disk ToolKit 1.8 offers after formatting:
+it always runs out of stack. It works on a Mac II.
 
 If a program asks for a name and a company, any will do.
 
