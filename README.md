@@ -39,8 +39,8 @@ with a blank disk and the other floppies beside it.
 
 ## Tools
 
-[`tools/`](tools/README.md) has other companies' software, for testing: hard disk formatting tools
-for now, each on its own floppy.
+[`tools/`](tools/README.md) has other companies' software, for testing: tools that format or list
+SCSI disks for now.
 
 ## Where they come from
 
