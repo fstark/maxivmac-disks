@@ -25,7 +25,7 @@ The Mac writes to its disks, so start from a copy:
 
 ## Applications
 
-`apps.hfs` is a 20 MB disk without a System, to use next to any System 6 or 7 disk. It has 13 MB free:
+`apps.hfs` is a 20 MB disk without a System, to use next to any System 6 or 7 disk. It has 10 MB free:
 
     cp 6.0.8.hfs my-disk.hfs
     cp apps.hfs my-apps.hfs
@@ -39,13 +39,16 @@ The Mac writes to its disks, so start from a copy:
 | Photoshop 1.0.7 | Three pictures: Clown, Tiger, Young Lady |
 | THINK C 5.0 | Its debugger, libraries, reference and demos. Some demos are in French |
 | ResEdit 2.1.3 | |
+| Netscape Navigator 2.01 | Needs a Mac II, System 7 and MacTCP, which is on [`tools/network.dsk`](tools/README.md#network) |
 
-All were started on a Plus with System 6.0.8 and a Mac II with 7.1, both with their pictures and a demo of
-THINK C.
+All but Netscape were started on a Plus with System 6.0.8 and a Mac II with 7.1, both with their pictures
+and a demo of THINK C.
 
 - **MacPaint on a Mac II** needs a black and white screen: choose it in the Monitors control panel first.
   It draws garbage in colors.
 - **Photoshop** finds its preferences in its own folder, in `PS Prefs`. Without that file, it asks where they are.
+- **Netscape** loaded a page on a Mac II with 7.1. On a Plus it crashes when it starts: it has instructions of
+  the 68020. At the first start, accept the licence, then the alert about its old home page.
 - **TeachText 7**, on the System 7 disks, doesn't start with System 6. This older one works with both.
 
 ## Build a disk
@@ -65,7 +68,7 @@ with a blank disk and the other floppies beside it.
 ## Tools
 
 [`tools/`](tools/README.md) has other companies' software, for testing: tools that format or list
-SCSI disks for now.
+SCSI disks, MacTCP and network adapters, and MODE32.
 
 ## Where they come from
 
@@ -80,6 +83,7 @@ SCSI disks for now.
 - **`apps.hfs`:** MacWrite, MacPaint, Photoshop and the pictures are from
   [kiosk-macplus](https://github.com/fstark/kiosk-macplus), a disk with many more applications and games.
   THINK C, ResEdit and TeachText are from the disk that builds the INIT of maxivmac, `macsrc/build.hfs`.
+  Netscape was installed on System 7.1 by its installer, `tools/originals/Netscape_2.01_Installer.bin`.
 
 The maxivmac repository has its own copy of `6.0.8.hfs` and `7.1.hfs`: its tests need
 that exact 6.0.8, and the application installs both.

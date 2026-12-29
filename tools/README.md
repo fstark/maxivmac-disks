@@ -46,9 +46,21 @@ Panel. In System 7, open it from the floppy.
 | Disk | What it is | Original | From |
 |------|------------|----------|------|
 | `daynaport-7.7.1.dsk` | DaynaPORT Installer 7.7.1 (Dayna, 1997), 1.44 MB. Has the driver 1.2.5 of the DaynaPORT SCSI/Link, an Ethernet adapter for the SCSI port | `DaynaPORT_Installer.img_.sit` | [archive.org](https://archive.org/details/dayna-port-installer.img) |
+| `network.dsk` | MacTCP 2.0.6 (Apple, 1994), MacTCP Ping 2.0.2, and InterSLIP 1.0.2d2, for a serial port | `mactcp206.sit_.bin`, for MacTCP only | Not noted |
 
-The installer opens on Systems 6.0.8 and 7.1, on a Plus and on a Mac II. The driver isn't tested yet:
-maxivmac doesn't emulate the adapter. Its Read Me says to have no other Ethernet adapter in the Mac.
+**DaynaPORT:** the installer opens on Systems 6.0.8 and 7.1, on a Plus and on a Mac II. maxivmac emulates
+the adapter, with `--scsi4=daynaport`.
+
+**MacTCP** goes in the Control Panels folder of System 7, or the System Folder of System 6. Its settings for
+each adapter are in maxivmac's
+[ETHERNET.md](https://github.com/fstark/maxivmac/blob/master/docs/features/ETHERNET.md). MacTCP Ping needs an
+adapter to be chosen first: without one, it says "Cannot open MacTCP driver".
+
+Tested with maxivmac's own Ethernet: MacTCP Ping reaches the host from System 6.0.8 on a Plus, and 7.1 on a
+Mac II. InterSLIP isn't tested from this disk.
+
+Netscape is on `apps.hfs`. Its installer, `originals/Netscape_2.01_Installer.bin`, is a MacBinary file: it
+also has the version for PowerPC.
 
 ## Memory
 
@@ -63,6 +75,8 @@ Addressing in the Memory control panel, and restart. It doesn't work with System
 
 `silverlining-5.7.dsk`, `fwb-hdt-1.8.dsk` and `scsiprobe-4.3-5.2.dsk` are the original Disk Copy 4.2
 images. The others are raw images, 800K or 1.44 MB.
+
+`network.dsk` was made from files that were already installed on a disk, but MacTCP, which is from its archive.
 
 Those of Hard Disk ToolKit 1.3.1, DaynaPORT and MODE32 were compressed by Disk Copy 6, which macOS can't read any more.
 Unpack the archive with `unar`, then:
