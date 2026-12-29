@@ -23,6 +23,31 @@ The Mac writes to its disks, so start from a copy:
     cp 7.1.hfs my-disk.hfs
     maxivmac --model=MacII my-disk.hfs
 
+## Applications
+
+`apps.hfs` is a 20 MB disk without a System, to use next to any System 6 or 7 disk. It has 13 MB free:
+
+    cp 6.0.8.hfs my-disk.hfs
+    cp apps.hfs my-apps.hfs
+    maxivmac --model=MacPlus my-disk.hfs my-apps.hfs
+
+| Application | With it |
+|---|---|
+| TeachText, of 1988 | |
+| MacWrite 1.6 | |
+| MacPaint 1.5 | A picture, Woodblock |
+| Photoshop 1.0.7 | Three pictures: Clown, Tiger, Young Lady |
+| THINK C 5.0 | Its debugger, libraries, reference and demos. Some demos are in French |
+| ResEdit 2.1.3 | |
+
+All were started on a Plus with System 6.0.8 and a Mac II with 7.1, both with their pictures and a demo of
+THINK C.
+
+- **MacPaint on a Mac II** needs a black and white screen: choose it in the Monitors control panel first.
+  It draws garbage in colors.
+- **Photoshop** finds its preferences in its own folder, in `PS Prefs`. Without that file, it asks where they are.
+- **TeachText 7**, on the System 7 disks, doesn't start with System 6. This older one works with both.
+
 ## Build a disk
 
 `build.sh` makes a disk from the floppies. maxivmac runs Apple's Installer by itself,
@@ -56,4 +81,4 @@ SCSI disks for now.
 The maxivmac repository has its own copy of `6.0.8.hfs` and `7.1.hfs`: its tests need
 that exact 6.0.8, and the application installs both.
 
-The System software belongs to Apple.
+The System software belongs to Apple, and the applications to their publishers.
