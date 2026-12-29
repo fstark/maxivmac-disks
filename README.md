@@ -77,6 +77,9 @@ SCSI disks for now.
 - **7.0.1.1:** stamped "SS-7.0.1.1".
 - **7.5.3:** `Disk Tools 2.dsk` is for PowerPC Macs and those with IDE disks. The Plus
   can't start from these floppies.
+- **`apps.hfs`:** MacWrite, MacPaint, Photoshop and the pictures are from
+  [kiosk-macplus](https://github.com/fstark/kiosk-macplus), a disk with many more applications and games.
+  THINK C, ResEdit and TeachText are from the disk that builds the INIT of maxivmac, `macsrc/build.hfs`.
 
 The maxivmac repository has its own copy of `6.0.8.hfs` and `7.1.hfs`: its tests need
 that exact 6.0.8, and the application installs both.
